@@ -1,3 +1,5 @@
+
+
 # velog2tistory
 
 <p align="center">
@@ -83,6 +85,7 @@ cp config.example.py config.py
 | 항목                                | 설명                                                               |
 | ----------------------------------- | ------------------------------------------------------------------ |
 | `VELOG_USERNAME`                    | Velog 아이디 (`velog.io/@아이디`)                                  |
+| `VELOG_GRAPHQL`                     | Velog GraphQL 엔드포인트. 기본값(`https://v2.velog.io/graphql`) / 실패 시 `https://v3.velog.io/graphql` 사용 |
 | `TISTORY_BLOG`                      | Tistory 서브도메인 (`서브도메인.tistory.com`)                      |
 | `GH_USER` / `GH_REPO` / `GH_BRANCH` | 이미지 호스팅용 **public** GitHub 저장소                           |
 | `PUBLISH_DELAY_SEC`                 | 글 사이 발행 간격(초). (너무 짧으면 어뷰징으로 오인될 수 있습니다) |
@@ -184,7 +187,7 @@ Tistory 에디터 DOM이 바뀌면 셀렉터가 어긋날 수 있습니다. <cod
 - 이미지는 Velog CDN에서 내려받아 GitHub로 재호스팅하며, Tistory 자체 이미지 서버로는 올리지 않습니다.
 - 대량 연속 발행은 어뷰징으로 오인될 수 있으니 `PUBLISH_DELAY_SEC`를 충분히 둬 주세요.
 
-버그나 개선점을 발견하면 [이슈](https://github.com/yooncandooit/velog2tistory/issues)를 남겨주세요! 특히 **Tistory 에디터 셀렉터 변경**은 재현 환경(브라우저, 날짜)와 함께 알려주시면 빠르게 대응할 수 있으며, PR도 환영합니다. 🙂
+버그나 개선점을 발견하면 [이슈](https://github.com/yooncandooit/velog2tistory/issues)를 남겨주세요! 특히 **Tistory 에디터 셀렉터 변경**은 재현 환경(브라우저, 날짜)과 함께 알려주시면 빠르게 대응할 수 있으며, PR도 환영합니다. 🙂
 
 ## Disclaimer
 
